@@ -1,0 +1,150 @@
+/* =========================================
+   6. 全局表格样式 (QTableWidget)
+   ========================================= */
+QTableWidget {
+    background-color: #1e1e1e; /* 极具高级感的深灰背景 */
+    color: #d0d0d0;            /* 浅灰色普通文字 */
+    border: none;
+    outline: none;
+    selection-background-color: #333333; /* 选中行时变成稍亮的深灰色 */
+    selection-color: #ffffff;            /* 选中时文字高亮为纯白 */
+}
+
+QTableWidget::item {
+    border-bottom: 1px solid #2b2b2b; /* 行与行之间隐约的暗色分割线，替代你原来的 #F0F0F0 */
+    padding-left: 10px;
+}
+
+QHeaderView::section {
+    background-color: #1e1e1e; /* 表头背景和表格融为一体 */
+    color: #888888;            /* 表头文字稍微暗一点，突出数据 */
+    border: none;
+    border-bottom: 1px solid #3c3c3c; /* 表头底部的稍微明显的分割线 */
+    font-weight: bold;
+    height: 40px;
+}
+
+/* =========================================
+   1. 左侧导航栏 (Navigation List)
+   ========================================= */
+QListWidget#listNavigation {
+    background-color: #2b2b2b;
+    border-right: 1px solid #3c3c3c;
+    color: #d0d0d0;
+    font-size: 14px;
+    outline: none;
+}
+QListWidget#listNavigation::item {
+    height: 40px;
+    padding-left: 15px;
+}
+QListWidget#listNavigation::item:hover {
+    background-color: #333333;
+    color: #ffffff;
+}
+QListWidget#listNavigation::item:selected {
+    background-color: #333333;
+    color: #ffffff;
+    font-weight: bold;
+    border-left: 3px solid #EC4141;
+}
+
+/* =========================================
+   2. 底部播放条底板 (Bottom Widget)
+   ========================================= */
+QWidget#widgetBottom {
+    background-color: #222225;
+    border-top: 1px solid #3c3c3c;
+}
+
+/* =========================================
+   3. 底部文字排版
+   ========================================= */
+QWidget#widgetBottom QLabel { color: #d0d0d0; }
+QLabel#labelBottomName { font-size: 14px; }
+QLabel#labelBottomArtist { color: #777777; font-size: 12px; }
+QLabel#labelTime {
+    color: #666666;
+    font-size: 11px;
+    font-family: 'Consolas', monospace;
+    margin-right: 10px;
+}
+
+/* =========================================
+   4. 底部播放控制按钮
+   ========================================= */
+QWidget#widgetBottom QPushButton {
+    background: transparent;
+    border: none;
+    color: #d0d0d0;
+    font-size: 15px;
+}
+QWidget#widgetBottom QPushButton:hover {
+    color: #ffffff;
+}
+QPushButton#btnPlayPause {
+    background-color: #333333;
+    border-radius: 17px;
+    min-width: 34px;
+    min-height: 34px;
+}
+QPushButton#btnPlayPause:hover {
+    background-color: #444444;
+}
+
+/* =========================================
+   5. 底部进度条 (Slider)
+   ========================================= */
+QSlider::groove:horizontal {
+    border: none;
+    height: 4px;
+    background: #444444;
+    border-radius: 2px;
+}
+QSlider::sub-page:horizontal {
+    background: #EC4141;
+    border-radius: 2px;
+}
+QSlider::handle:horizontal {
+    background: #EC4141;
+    width: 10px;
+    height: 10px;
+    margin: -3px 0;
+    border-radius: 5px;
+}
+QSlider::handle:horizontal:hover {
+    width: 14px;
+    height: 14px;
+    margin: -5px 0;
+    border-radius: 7px;
+}
+
+
+/* ========================================== */
+/* 👤 个人中心下拉菜单样式 (#userMenu)          */
+/* ========================================== */
+
+QMenu#userMenu {
+    background-color: #2b2b2b;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 5px;
+}
+
+QMenu#userMenu::item {
+    color: #d0d0d0;
+    padding: 8px 30px;
+    font-size: 13px;
+    border-radius: 4px;
+}
+
+QMenu#userMenu::item:selected {
+    background-color: #3b3b3b;
+    color: #ffffff;
+}
+
+QMenu#userMenu::separator {
+    height: 1px;
+    background: #444;
+    margin: 4px 10px;
+}
